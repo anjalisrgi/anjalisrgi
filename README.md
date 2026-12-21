@@ -50,4 +50,5 @@ Three modular, zero-dependency Python CLI/library tools engineered as pre-flight
 ## 📫 Connect
 
 - **LinkedIn:** [linkedin.com/in/anjali-gupta-911018333](https://www.linkedin.com/in/anjali-gupta-911018333/)
+- **Email:** [er.anjaliguptasrgi@gmail.com](mailto:er.anjaliguptasrgi@gmail.com)
 - **Location:** India
