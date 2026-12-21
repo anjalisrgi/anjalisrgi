@@ -36,8 +36,9 @@ I build zero-dependency Python developer tools and contribute upstream fixes tha
 | **aaryanrwt/athena** | Enforced fail-closed SHA-256 freshness verification on stale context slices | [#36](https://github.com/aaryanrwt/athena/pull/36) |
 | **Wareeday/rankmill** | Improved CLI feedback when search queries match no documents | [#48](https://github.com/Wareeday/rankmill/pull/48) |
 
-### Open / Under Maintainer Review (5 PRs)
+### Open / Under Maintainer Review (6 PRs)
 
+- [`esploro-group/regulog#100`](https://github.com/esploro-group/regulog/pull/100) — Restrict `ClientProfileModel.risk_tolerance` to `Literal["low", "medium", "high"]` with OpenAPI enum schema
 - [`karthik1219/flakyguard#88`](https://github.com/karthik1219/flakyguard/pull/88) — Support gzipped JUnit and TestNG XML reports (`.xml.gz`)
 - [`Xylos-Labs/agent-memory-mini#308`](https://github.com/Xylos-Labs/agent-memory-mini/pull/308) — Add `--json` single-line output option to `tags` command
 - [`aakash1552005/rerunner#251`](https://github.com/aakash1552005/rerunner/pull/251) — Support custom regex sanitizer rules via `pyproject.toml` and `rerunner.toml`
