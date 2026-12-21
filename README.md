@@ -1,53 +1,48 @@
 # Hi, I'm Anjali Gupta 👋
 
-**AI Engineering | Intelligent Automation | Developer Tooling | Open Source**
+**AI & Quality Automation Engineer · Python · Agentic AI · MCP · LLM Reliability & DevSecOps**
 
-I build zero-dependency Python developer tools and contribute upstream fixes that make AI coding agents, MCP infrastructure, JSON tool schemas, and CI pipelines more reliable and secure.
+I build static developer tooling and contribute upstream fixes focused on **AI agent reliability, cross-provider tool schema governance, automated testing, and CI/CD quality gates**.
 
-## 🎯 Focus Areas
+## 🛠️ AI Agent & DevSecOps Quality Suite
 
-- AI agent reliability, cross-provider tool schema compatibility, and MCP configuration tooling
-- Developer productivity, static CI guardrails, and configuration security
-- Automated testing (`pytest`, `unittest`), AST static analysis, and GitHub Actions automation
+Three modular, zero-dependency Python CLI/library tools engineered as pre-flight CI guardrails:
 
-## 🛠️ Featured Open-Source Projects
-
-| Project | What it solves | Stack |
+| Project | Problem Solved & Differentiator | Key Capabilities |
 |---|---|---|
-| [**toolschema-doctor**](https://github.com/anjalisrgi/toolschema-doctor) | Cross-provider JSON Schema linter (`OpenAI Strict`, `Gemini`, `Claude`, `MCP`), target normalizer, static Python `@tool` AST extractor, and token-budget auditor (SARIF 2.1.0 + GitHub Action) | Python 3.10+ · Zero deps |
-| [**mcp-doctor**](https://github.com/anjalisrgi/mcp-doctor) | Security auditor, client config linter, and live JSON-RPC handshake/token-budget probe across Claude Code, Cursor, VS Code, Codex CLI, and Roo Code MCP configs | Python 3.10+ · Zero deps |
-| [**envguard**](https://github.com/anjalisrgi/envguard) | Secret leak scanner, `.env` vs `.env.example` parity checker, multiline dotenv validator, and redacted example generator for CI & pre-commit | Python 3.10+ · Zero deps |
+| [**toolschema-doctor**](https://github.com/anjalisrgi/toolschema-doctor) | Cross-provider AI tool schemas break silently across model APIs | **Lint (`TSD001`–`TSD012`), normalize, AST-scan `@tool` code, budget context tokens, and detect breaking schema regressions (`diff` `TSD101`–`TSD109`)** across OpenAI Strict, Gemini, Claude, and MCP (`SARIF`, GitHub Action) |
+| [**mcp-doctor**](https://github.com/anjalisrgi/mcp-doctor) | Shared MCP configs leak secrets, break IDE keys, or bloat prompts | Audits 8 AI client formats statically, detects exposed tokens/unpinned servers, and probes stdio handshakes for stdout framing errors, latency (`latency_ms`), and token footprint |
+| [**envguard**](https://github.com/anjalisrgi/envguard) | `.env` misconfigurations & accidental key commits break builds | Combines dotenv syntax & multiline parsing, placeholder-aware secret masking, `.env` vs `.env.example` parity diffing, and safe template generation |
 
-## 🤝 Open-Source Contributions
+## 📐 Engineering Case Studies
 
-### Merged Upstream PRs (14 across 11 repositories)
+### 1. Streaming XML Parser & Memory Optimization — [`karthik1219/flakyguard#76`](https://github.com/karthik1219/flakyguard/pull/76)
+- **Problem:** JUnit and TestNG XML report parsers built a full in-memory DOM via `ElementTree.parse()`, allocating unnecessary memory on multi-thousand-test CI XML artifacts.
+- **Solution:** Refactored both parsers to streaming `ElementTree.iterparse()` with immediate `elem.clear()` cleanup while preserving backward-compatible output, plus follow-up test hardening for large 6,000-case JUnit and 2,500-method TestNG suites.
+- **Measured Outcome (Python 3.12 `tracemalloc`, 6,000 synthetic `<testcase>` XML):** Peak traced XML memory dropped from **`3,281.3 KiB` (`ET.parse`) -> `1,203.6 KiB` (`parse_junit_xml`)** (~63% lower peak allocation).
 
-| Repository | Technical Contribution | PR(s) |
+### 2. Cross-Provider Schema Regression Gate (`diff`) — [`toolschema-doctor v0.2.0`](https://github.com/anjalisrgi/toolschema-doctor)
+- **Problem:** Changing a parameter from optional to `required`, narrowing `string | null` -> `string`, or dropping an enum value breaks downstream agent tool calls even when syntax remains valid JSON Schema.
+- **Solution:** Implemented recursive `$ref`-aware contract diffing (`diff_tools` / `toolschema-doctor diff`) catching breaking changes (`TSD101`–`TSD105`), provider compatibility regressions (`TSD106`), and token growth (`TSD107`), auditing 100 synthetic schemas in `7.66 ms` and diffing 100 schemas in `28.26 ms`.
+
+### 3. ML Feature Leakage & MCP Reliability Governance — [`autoxgb#138`](https://github.com/esploro-group/autoxgb/pull/138) · [`Aletheore#1908`](https://github.com/Aletheore/Aletheore/pull/1908)
+- Added `missingness_proxy` detection in `autoxgb` to flag features whose nullness systematically diverges across splits.
+- Added `roo` (Roo Code) target integration to `Aletheore`'s MCP client installer and expanded error-handling/cleanup regression tests for MCP observation in [`CONTINUUM#2549`](https://github.com/Under-Research-Labs/CONTINUUM/pull/2549).
+
+## 🤝 Selected Upstream Open-Source Contributions
+
+| Repository | Engineering Impact | PR |
 |---|---|---|
-| **karthik1219/flakyguard** | Added `--sort duration` ordering, `--min-fails` threshold filtering, and streaming JUnit/TestNG XML parsing via `iterparse` | [#42](https://github.com/karthik1219/flakyguard/pull/42) · [#43](https://github.com/karthik1219/flakyguard/pull/43) · [#76](https://github.com/karthik1219/flakyguard/pull/76) |
-| **finwitz/topo** | Added Laravel `routes/web.php` & `routes/api.php` discovery and fixed trailing slash normalization on prefixed routes | [#90](https://github.com/finwitz/topo/pull/90) · [#93](https://github.com/finwitz/topo/pull/93) |
-| **Aletheore/Aletheore** | Added `roo` (Roo Code) target support to the MCP client configuration installer | [#1908](https://github.com/Aletheore/Aletheore/pull/1908) |
-| **esploro-group/carveout** | Added automated CLI tests verifying the README Rule 144 worked example and `examples/` policy packs | [#78](https://github.com/esploro-group/carveout/pull/78) |
-| **aakash1552005/rerunner** | Fixed package version consistency by deriving `__version__` from installed metadata and `pyproject.toml` | [#233](https://github.com/aakash1552005/rerunner/pull/233) |
-| **Under-Research-Labs/CONTINUUM** | Added error-branch and cleanup test coverage for `mcp/observation.py` | [#2549](https://github.com/Under-Research-Labs/CONTINUUM/pull/2549) |
-| **esploro-group/autoxgb** | Added missingness-proxy feature leakage detection across train/validation splits | [#138](https://github.com/esploro-group/autoxgb/pull/138) |
-| **brekkylab/backlot** | Restricted Google Drive `files.list` `'me'` owner handling and enforced HTTP 400 validation on empty owner values | [#1998](https://github.com/brekkylab/backlot/pull/1998) |
-| **aiowapy/aiowapy** | Prevented orphaned reactions when deleting chat messages in store operations | [#28](https://github.com/aiowapy/aiowapy/pull/28) |
-| **aaryanrwt/athena** | Enforced fail-closed SHA-256 freshness verification on stale context slices | [#36](https://github.com/aaryanrwt/athena/pull/36) |
-| **Wareeday/rankmill** | Improved CLI feedback when search queries match no documents | [#48](https://github.com/Wareeday/rankmill/pull/48) |
+| **karthik1219/flakyguard** | Streaming XML `iterparse`, `--min-fails` filtering, `--sort duration` | [#76](https://github.com/karthik1219/flakyguard/pull/76) · [#43](https://github.com/karthik1219/flakyguard/pull/43) · [#42](https://github.com/karthik1219/flakyguard/pull/42) |
+| **esploro-group/autoxgb** | Automated `missingness_proxy` feature leakage detection | [#138](https://github.com/esploro-group/autoxgb/pull/138) |
+| **Aletheore/Aletheore** | Added Roo Code client support to MCP configuration installer | [#1908](https://github.com/Aletheore/Aletheore/pull/1908) |
+| **finwitz/topo** | Laravel `routes/web.php` & `routes/api.php` discovery and route path normalization | [#90](https://github.com/finwitz/topo/pull/90) · [#93](https://github.com/finwitz/topo/pull/93) |
+| **esploro-group/carveout** | CLI regression tests verifying README worked policy example & bundled packs | [#78](https://github.com/esploro-group/carveout/pull/78) |
 
-### Open / Under Maintainer Review (6 PRs)
+🔍 **Live Contribution Trackers:** [All Merged External PRs](https://github.com/search?q=author%3Aanjalisrgi+is%3Apr+is%3Amerged+-user%3Aanjalisrgi+is%3Apublic&type=pullrequests) · [Live Pending External PRs](https://github.com/search?q=author%3Aanjalisrgi+is%3Apr+is%3Aopen+-user%3Aanjalisrgi+is%3Apublic&type=pullrequests)
 
-- [`esploro-group/regulog#100`](https://github.com/esploro-group/regulog/pull/100) — Restrict `ClientProfileModel.risk_tolerance` to `Literal["low", "medium", "high"]` with OpenAPI enum schema
-- [`karthik1219/flakyguard#88`](https://github.com/karthik1219/flakyguard/pull/88) — Support gzipped JUnit and TestNG XML reports (`.xml.gz`)
-- [`Xylos-Labs/agent-memory-mini#308`](https://github.com/Xylos-Labs/agent-memory-mini/pull/308) — Add `--json` single-line output option to `tags` command
-- [`aakash1552005/rerunner#251`](https://github.com/aakash1552005/rerunner/pull/251) — Support custom regex sanitizer rules via `pyproject.toml` and `rerunner.toml`
-- [`adlerqa/wardeniq#347`](https://github.com/adlerqa/wardeniq/pull/347) — Halt hung worker heartbeats after configurable silence timeout to unblock migrations
-- [`repowise-dev/repowise#7634`](https://github.com/repowise-dev/repowise/pull/7634) — Name attention item kinds explicitly in the changes checklist report line
+## ⚙️ Core Technical Stack
 
-## ⚙️ Technical Expertise
-
-- **Languages:** Python (3.10–3.13)
-- **AI Engineering:** MCP (Model Context Protocol), OpenAI / Anthropic / Gemini tool schemas, LLM reliability & agent tooling
-- **DevSecOps & CI:** GitHub Actions, `pre-commit`, SARIF 2.1.0, secret scanning, config parity validation
-- **Quality & Testing:** `pytest`, `unittest`, `ruff`, `mypy`, Python `ast` static analysis
+- **Languages & Tooling:** Python (3.10–3.13), JSON Schema, Python `ast`, TOML, REST / FastAPI / Pydantic
+- **AI & Agent Reliability:** MCP (Model Context Protocol), OpenAI Strict / Gemini / Claude tool contracts, contract regression testing
+- **Testing & CI/CD:** `pytest`, `unittest`, `ruff`, `mypy`, GitHub Actions, `pre-commit`, SARIF 2.1.0, DevSecOps guardrails
