@@ -46,3 +46,8 @@ Three modular, zero-dependency Python CLI/library tools engineered as pre-flight
 - **Languages & Tooling:** Python (3.10–3.13), JSON Schema, Python `ast`, TOML, REST / FastAPI / Pydantic
 - **AI & Agent Reliability:** MCP (Model Context Protocol), OpenAI Strict / Gemini / Claude tool contracts, contract regression testing
 - **Testing & CI/CD:** `pytest`, `unittest`, `ruff`, `mypy`, GitHub Actions, `pre-commit`, SARIF 2.1.0, DevSecOps guardrails
+
+## 📫 Connect
+
+- **LinkedIn:** [linkedin.com/in/anjali-gupta-911018333](https://www.linkedin.com/in/anjali-gupta-911018333/)
+- **Location:** India
