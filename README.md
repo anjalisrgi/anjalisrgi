@@ -20,12 +20,13 @@ I build zero-dependency Python developer tools and contribute upstream fixes tha
 
 ## 🤝 Open-Source Contributions
 
-### Merged Upstream PRs (13 across 10 repositories)
+### Merged Upstream PRs (14 across 11 repositories)
 
 | Repository | Contribution | PR(s) |
 |---|---|---|
 | **karthik1219/flakyguard** | Added multi-report parsing support, test hardening, and edge-case fixes | [#42](https://github.com/karthik1219/flakyguard/pull/42) · [#43](https://github.com/karthik1219/flakyguard/pull/43) · [#76](https://github.com/karthik1219/flakyguard/pull/76) |
 | **finwitz/topo** | Bug fixes and feature improvements in upstream Python workflows | [#90](https://github.com/finwitz/topo/pull/90) · [#93](https://github.com/finwitz/topo/pull/93) |
+| **esploro-group/carveout** | Automated verification of README Rule 144 worked example & `examples/` packs | [#78](https://github.com/esploro-group/carveout/pull/78) |
 | **Aletheore/Aletheore** | Added Roo Code client support | [#1908](https://github.com/Aletheore/Aletheore/pull/1908) |
 | **aakash1552005/rerunner** | Cassette recording / sanitization contribution | [#233](https://github.com/aakash1552005/rerunner/pull/233) |
 | **Under-Research-Labs/CONTINUUM** | Added error-branch test coverage for MCP observation | [#2549](https://github.com/Under-Research-Labs/CONTINUUM/pull/2549) |
@@ -38,9 +39,9 @@ I build zero-dependency Python developer tools and contribute upstream fixes tha
 ### Open / Under Maintainer Review
 
 - [`karthik1219/flakyguard#88`](https://github.com/karthik1219/flakyguard/pull/88) — Support gzipped XML reports (`.xml.gz`) *(4/4 CI checks green)*
-- [`esploro-group/carveout#78`](https://github.com/esploro-group/carveout/pull/78) — Verify README Rule 144 worked example & `examples/` packs
 - [`Xylos-Labs/agent-memory-mini#308`](https://github.com/Xylos-Labs/agent-memory-mini/pull/308) — Add `--json` single-line output to `tags` command
-- [`aakash1552005/rerunner#251`](https://github.com/aakash1552005/rerunner/pull/251) — Custom regex sanitizer rules via `pyproject.toml` and `rerunner.toml`
+- [`aakash1552005/rerunner#251`](https://github.com/aakash1552005/rerunner/pull/251) — Custom regex sanitizer rules via `pyproject.toml` and `rerunner.toml` *(22/22 CI checks green)*
+- [`adlerqa/wardeniq#347`](https://github.com/adlerqa/wardeniq/pull/347) — Halt hung worker heartbeats after silence timeout to unblock migrations
 - [`repowise-dev/repowise#7634`](https://github.com/repowise-dev/repowise/pull/7634) — Upstream PR *(18/18 CI checks passed)*
 
 ## ⚙️ Technical Expertise
