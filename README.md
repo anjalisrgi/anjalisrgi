@@ -1,4 +1,4 @@
-Python tooling for AI agent fault injection, business-state invariants, semantic test verification, RAG groundedness gating, MCP compliance, and tool schema contracts.
+I build open-source tools that test AI agents, verify AI-generated code, and prevent unreliable AI systems from reaching production.
 
 [LinkedIn](https://www.linkedin.com/in/anjali-gupta-911018333/) · [Email](mailto:er.anjaliguptasrgi@gmail.com) · [Merged External PRs](https://github.com/search?q=author%3Aanjalisrgi+is%3Apr+is%3Amerged+-user%3Aanjalisrgi+is%3Apublic&type=pullrequests) · India
 
