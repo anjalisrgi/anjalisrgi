@@ -1,18 +1,15 @@
-I build open-source tools that test AI agents, verify AI-generated code, and prevent unreliable AI systems from reaching production.
+I build Python tools that catch AI agent failures, weak tests and breaking tool changes before deployment.
 
-[LinkedIn](https://www.linkedin.com/in/anjali-gupta-911018333/) · [Email](mailto:er.anjaliguptasrgi@gmail.com) · [Merged External PRs](https://github.com/search?q=author%3Aanjalisrgi+is%3Apr+is%3Amerged+-user%3Aanjalisrgi+is%3Apublic&type=pullrequests) · India
+[LinkedIn](https://www.linkedin.com/in/anjali-gupta-911018333/) · [Email](mailto:er.anjaliguptasrgi@gmail.com) · [Merged PRs](https://github.com/search?q=author%3Aanjalisrgi+is%3Apr+is%3Amerged+-user%3Aanjalisrgi+is%3Apublic&type=pullrequests)
 
 ## Selected Open-Source Contributions
 
-- **ML data leakage detection** ([autoxgb #138](https://github.com/esploro-group/autoxgb/pull/138)) — Added AUC-based detection of predictive missing-value patterns with regression tests.
-- **Streaming XML processing** ([flakyguard #76](https://github.com/karthik1219/flakyguard/pull/76)) — Implemented streaming JUnit and TestNG parsing with regression fixtures covering 6,000 and 2,500 cases.
-- **Configuration correctness** ([carveout #99](https://github.com/esploro-group/carveout/pull/99)) — Added duplicate-key detection for YAML and JSON inputs with validation tests.
+- [AutoXGB #138](https://github.com/esploro-group/autoxgb/pull/138) — Detect data leakage from predictive missing-value patterns using AUC.
+- [FlakyGuard #76](https://github.com/karthik1219/flakyguard/pull/76) — Stream JUnit and TestNG reports, tested with 6,000 and 2,500 cases.
+- [Carveout #99](https://github.com/esploro-group/carveout/pull/99) — Reject duplicate YAML and JSON keys across CLI and UI inputs.
 
-## AI Quality & Reliability Suite
+## Featured Projects
 
-- **[agent-reliability-lab](https://github.com/anjalisrgi/agent-reliability-lab)** — Fault-injection harness, SQLite business-state invariants, 15 executable Incident Museum reproductions, and 36 Hinglish/Indic multi-turn scenarios.
-- **[testtruth](https://github.com/anjalisrgi/testtruth)** — Python AST semantic test quality analyzer, assertion-weakening PR diff checker, and controlled mutation verifier.
-- **[agent-eval-gate](https://github.com/anjalisrgi/agent-eval-gate)** — CI release gating with proposition-aligned RAG judging, RAG Evidence Inspector, Eval Mutation Lab, and cost-per-success regression checks.
-- **[toolschema-doctor](https://github.com/anjalisrgi/toolschema-doctor)** — Direction-aware JSON Schema contract diffing (`input`/`output`), Agent Migration Doctor, and CI gating across OpenAI, Claude, Gemini, and MCP.
-- **[mcp-doctor](https://github.com/anjalisrgi/mcp-doctor)** — Preflight MCP config auditing, bounded stdio handshake probing, and MCP Compatibility Observatory.
-- **[envguard](https://github.com/anjalisrgi/envguard)** — `.env` schema validation, duplicate/drift checks, and default `[REDACTED]` secret masking.
+- [agent-reliability-lab](https://github.com/anjalisrgi/agent-reliability-lab) — Test whether AI agents preserve business rules when tools fail.
+- [toolschema-doctor](https://github.com/anjalisrgi/toolschema-doctor) — Detect breaking input and output contract changes across AI providers.
+- [testtruth](https://github.com/anjalisrgi/testtruth) — Identify weakened assertions and verify whether tests catch real defects.
