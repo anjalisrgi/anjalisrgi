@@ -4,12 +4,12 @@ I build Python tools that catch AI agent failures, weak tests and breaking tool 
 
 ## Selected Open-Source Contributions
 
-- [AutoXGB #138](https://github.com/esploro-group/autoxgb/pull/138) — Detect data leakage from predictive missing-value patterns using AUC.
-- [FlakyGuard #76](https://github.com/karthik1219/flakyguard/pull/76) — Stream JUnit and TestNG reports, tested with 6,000 and 2,500 cases.
-- [Carveout #99](https://github.com/esploro-group/carveout/pull/99) — Reject duplicate YAML and JSON keys across CLI and UI inputs.
+- [AutoXGB #138](https://github.com/esploro-group/autoxgb/pull/138) Detect data leakage caused by predictive missing values using AUC.
+- [FlakyGuard #76](https://github.com/karthik1219/flakyguard/pull/76) Stream JUnit and TestNG reports with regression tests covering 6,000 and 2,500 cases.
+- [Carveout #99](https://github.com/esploro-group/carveout/pull/99) Prevent duplicate YAML and JSON keys from silently changing results.
 
 ## Featured Projects
 
-- [agent-reliability-lab](https://github.com/anjalisrgi/agent-reliability-lab) — Test whether AI agents preserve business rules when tools fail.
-- [toolschema-doctor](https://github.com/anjalisrgi/toolschema-doctor) — Detect breaking input and output contract changes across AI providers.
-- [testtruth](https://github.com/anjalisrgi/testtruth) — Identify weakened assertions and verify whether tests catch real defects.
+- [toolschema-doctor](https://github.com/anjalisrgi/toolschema-doctor) Detect breaking changes in AI tool contracts before deployment.
+- [agent-reliability-lab](https://github.com/anjalisrgi/agent-reliability-lab) Test whether agents preserve business rules when tools fail.
+- [testtruth](https://github.com/anjalisrgi/testtruth) Check whether Python tests catch real defects using controlled mutations.
